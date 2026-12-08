@@ -16,11 +16,12 @@ Most developers learn about security from a textbook. I learned it on the job.
 
 - **2018:** Service technician at Stanley. I installed, maintained and troubleshot **security systems**.
 - **2020 →** Migrationsverket. I work with **alarm management, alarm groups and central guard duty**, where mistakes are not an option.
-- **2025 →** Java development at Nackademin, plus an IT internship at Winniio. Now I build the systems instead of guarding them.
+- **2025 →** Java development at Nackademin. Now I build the systems instead of guarding them.
+- **Now:** Doing my **LIA (IT internship) at Winniio**, building real products in a dev team.
 
 I write code the way I was trained to think about security: **assume something will go wrong, and make sure it doesn't get through.**
 
-🎯 **Graduating June 2027. Open to junior Java / backend developer roles from then.**
+🎯 **LIA at Winniio right now. Graduating June 2027, open to junior Java / backend roles from then.**
 
 ---
 
