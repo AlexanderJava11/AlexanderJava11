@@ -1,24 +1,26 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00C2FF&center=true&vCenter=true&width=800&lines=Java+Developer+Student;Spring+Boot+%7C+REST+API+%7C+MySQL;Seeking+LIA+Autumn+2026" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00C2FF&center=true&vCenter=true&width=800&lines=6+years+securing+real+doors.;Now+I+build+the+digital+ones.;Java+%7C+Spring+Boot+%7C+Secure+Backends;Open+to+dev+roles+from+June+2027" />
+</p>
+
+<p align="center">
+  <a href="https://alexander-zeljic-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-00C2FF?style=for-the-badge&logo=netlify&logoColor=white" /></a>
+  <a href="http://www.linkedin.com/in/alexander-zeljic-3367913a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:a.zeljic@hotmail.se"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 # 👋 Hi, I'm Alexander Zeljic
 
-### 💻 Java Developer Student @ Nackademin
+### 🔐 From alarm systems to backend systems
 
-🚀 Passionate about Java development, software architecture and building real-world applications.
+Most developers learn about security from a textbook. I learned it on the job.
 
-🎯 Currently seeking a **LIA Internship for Autumn 2026**
+- **2018:** Service technician at Stanley. I installed, maintained and troubleshot **security systems**.
+- **2020 →** Migrationsverket. I work with **alarm management, alarm groups and central guard duty**, where mistakes are not an option.
+- **2025 →** Java development at Nackademin, plus an IT internship at Winniio. Now I build the systems instead of guarding them.
 
----
+I write code the way I was trained to think about security: **assume something will go wrong, and make sure it doesn't get through.**
 
-## 👨‍💻 About Me
-
-I am currently studying Java Development at Nackademin in Stockholm, Sweden.
-
-Alongside my studies, I have experience working in the public sector where responsibility, problem-solving and decision-making are part of everyday work.
-
-My goal is to become a skilled Java developer, Spring Boot and modern software solutions.
+🎯 **Graduating June 2027. Open to junior Java / backend developer roles from then.**
 
 ---
 
@@ -27,113 +29,53 @@ My goal is to become a skilled Java developer, Spring Boot and modern software s
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![IntelliJ](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 
-
-### Backend
-
-* ☕ Java
-* 🌱 Spring Boot
-* 🔗 REST APIs
-* 🗄️ MySQL
-* 🏗️ Hibernate / JPA
-
-### Frontend
-
-* 🎨 HTML5
-* 🎨 CSS
-* ⚡ JavaScript
-* 🅱️ Bootstrap
-* 🍃 Thymeleaf
-
-### Tools
-
-* 🐙 Git & GitHub
-* 💡 IntelliJ IDEA
-* 🐬 MySQL Workbench
-* 📦 Maven
+| Backend | Frontend | Tools |
+|---|---|---|
+| ☕ Java | 🎨 HTML5 & CSS | 🐙 Git & GitHub |
+| 🌱 Spring Boot | ⚡ JavaScript | 💡 IntelliJ IDEA |
+| 🔗 REST APIs | 🅱️ Bootstrap | 📦 Maven |
+| 🗄️ MySQL | 🍃 Thymeleaf | 🐬 MySQL Workbench |
+| 🏗️ Hibernate / JPA | | 🔄 CI/CD |
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🏨 Villa Avougjagi
-
-A full-stack hotel booking system built with Spring Boot, Thymeleaf and MySQL.
-
-**Features**
-
-* Customer management
-* Room management
-* Booking management
-* Availability control
-* Database integration
-
-**Tech:** Java, Spring Boot, Thymeleaf, MySQL, Hibernate
-
----
-
 ### 🔐 Secure Notes
-
-A secure note management application focused on authentication and security.
-
-**Features**
-
-* User registration
-* Login system
-* Password hashing
-* Database storage
-* OWASP-inspired security improvements
-
+A note app built with security first: registration, login, **password hashing** and OWASP-inspired hardening.
 **Tech:** Java, JDBC, MySQL
 
----
+### 🏨 Villa Avougjagi
+A full-stack hotel booking system with customers, rooms, bookings, availability control and database integration.
+**Tech:** Java, Spring Boot, Thymeleaf, MySQL, Hibernate
 
 ### 🛒 Alex Store
-
-Responsive e-commerce frontend application.
-
-**Features**
-
-* Product catalog
-* Shopping cart
-* API integration
-* Responsive design
-
+A responsive e-commerce frontend with product catalog, shopping cart and API integration.
 **Tech:** HTML, CSS, JavaScript, Bootstrap
+
+👉 **More on my portfolio:** [alexander-zeljic-portfolio.netlify.app](https://alexander-zeljic-portfolio.netlify.app/)
 
 ---
 
 ## 📚 Currently Learning
 
-* Spring Security
-* Docker
-* Testing with JUnit
-* Software Architecture
-* Cloud & DevOps fundamentals
+Spring Security · Docker · Testing with JUnit · Software Architecture · Cloud & DevOps · Ethical hacking
 
 ---
 
 ## 🎯 Looking For
 
-I am currently looking for a LIA internship where I can contribute and continue developing my skills within:
+From **June 2027**, a junior developer role where security matters:
 
-* Backend Development
-* Fullstack Development
-* Java & Spring Boot
-* REST APIs
-* Databases
-* Software Security
+- Backend / Fullstack Development
+- Java & Spring Boot
+- REST APIs & Databases
+- Secure coding & Software Security
 
----
-
-## 📫 Connect With Me
-
-📧 Email: [a.zeljic@hotmail.se](mailto:a.zeljic@hotmail.se)
-
-💼 LinkedIn: [www.linkedin.com/in/alexander-zeljic-3367913a](http://www.linkedin.com/in/alexander-zeljic-3367913a)
-
-📍 Stockholm, Sweden
-
-🎓 Nackademin – Java Development
+📍 Stockholm, Sweden · 🎓 Nackademin, Java Development
